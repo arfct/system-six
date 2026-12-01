@@ -1,7 +1,8 @@
 /* ---- menu bar and menus ----
    The bar is 20px with a 1px rule under it. A menu is a 1px frame with a
    1px shadow; items are 16px rows in the system face, inverted while
-   chosen, with no padding above the first row or below the last. Text
+   chosen, with half a row of paper above the first and below the last, the
+   same space a separator leaves either side of its line. Text
    starts 13px inside the frame, leaving the check mark its column, and
    the widest item ends 6px short of it. A separator is a full row with a
    dotted line 8px down, running frame to frame. */
@@ -39,7 +40,7 @@
   flex-direction: column;
   min-width: calc(120 * var(--s6-px));
   margin: 0;
-  padding: 0;
+  padding: calc(8 * var(--s6-px)) 0;
   border: var(--s6-px) solid var(--s6-ink);
   background: var(--s6-paper);
   box-shadow: var(--s6-px) var(--s6-px) 0 var(--s6-ink);

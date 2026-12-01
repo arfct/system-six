@@ -218,6 +218,9 @@
 :is(.s6.s6-smooth, .s6-smooth .s6) .s6-menu > [aria-checked="true"]:is(:hover, :focus-visible, .s6-chosen):not([aria-disabled="true"], :disabled) {
   background-image: var(--s6-vector-check-pressed);
 }
+:is(.s6.s6-smooth, .s6-smooth .s6) .s6-menu > :is([aria-disabled="true"], :disabled) {
+  color: var(--s6-dim);
+}
 :is(.s6.s6-smooth, .s6-smooth .s6) .s6-menu > :is(.s6-separator, [role="separator"], hr) {
   background: linear-gradient(var(--s6-dim), var(--s6-dim)) 0 calc(8 * var(--s6-px)) / 100% var(--s6-px) no-repeat;
 }
