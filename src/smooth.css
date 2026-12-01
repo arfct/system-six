@@ -219,7 +219,7 @@
   background-image: var(--s6-vector-check-pressed);
 }
 :is(.s6.s6-smooth, .s6-smooth .s6) .s6-menu > :is(.s6-separator, [role="separator"], hr) {
-  background: linear-gradient(var(--s6-dim), var(--s6-dim)) 0 calc(7.5 * var(--s6-px)) / 100% var(--s6-px) no-repeat;
+  background: linear-gradient(var(--s6-dim), var(--s6-dim)) 0 calc(8 * var(--s6-px)) / 100% var(--s6-px) no-repeat;
 }
 :is(.s6.s6-smooth, .s6-smooth .s6) :where(.s6-list, select[multiple], select[size]:not([size="1"])) {
   border-radius: var(--s6-r-field);
