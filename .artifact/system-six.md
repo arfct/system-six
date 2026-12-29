@@ -24,6 +24,6 @@ One CSS file holds all of System Six, a set of 1-bit desktop components modelled
 
 The stylesheet uses no JavaScript. Native controls inside an element with the class `s6` take the look, and classes supply what HTML has no element for, including menu bars, menus, tabs, windows, dialogs and ten 8×8 fill patterns. A checked checkbox takes an X, the default button carries a ring three pixels thick, a title bar has six stripes, and a disabled control is dimmed with a checkerboard.
 
-The bundled typeface is Pixel Operator by Jayvee Enaguas. A smooth variant draws the same strokes and offset shadows as vectors with squircle corners, and a dark mode exchanges ink and paper, bitmaps included. The preview page shows every component and state. Version 0.1.0 installs from the GitHub repository.
+The bundled typeface is Pixel Operator by Jayvee Enaguas. A smooth variant draws the same strokes and offset shadows as vectors with squircle corners, and a dark mode exchanges ink and paper, bitmaps included. The preview page shows every component and state. Version 1.0.0 installs from the GitHub repository.
 
 CSS. 2026.
